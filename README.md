@@ -25,4 +25,8 @@ It allows users to add, display, and delete tasks easily, with data stored in **
 ---
 
 ## 📂 Project Structure
-
+📁 ToDo-List
+│
+├── index.html
+├── style.css
+└── script.js
